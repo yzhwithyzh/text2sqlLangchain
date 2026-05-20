@@ -1,0 +1,50 @@
+relationships:
+  - name: 统计表_行政区划
+    description: 全省各县区历年公路基本情况统计表通过行政区划代码关联行政区划代码表，获取省市县名称
+    models:
+      - 全省各县区历年公路基本情况统计表
+      - 行政区划代码表
+    join_type: many_to_one
+    condition: "全省各县区历年公路基本情况统计表.行政区划代码 = 行政区划代码表.代码"
+  - name: 建设项目_行政区划
+    description: 农村公路建设项目通过行政区划代码关联行政区划代码表
+    models:
+      - 农村公路建设项目
+      - 行政区划代码表
+    join_type: many_to_one
+    condition: "农村公路建设项目.行政区划代码 = 行政区划代码表.代码"
+  - name: 养护项目_行政区划
+    description: 农村公路养护项目通过行政区划代码关联行政区划代码表
+    models:
+      - 农村公路养护项目
+      - 行政区划代码表
+    join_type: many_to_one
+    condition: "农村公路养护项目.行政区划代码 = 行政区划代码表.代码"
+  - name: 建设进度_建设项目
+    description: 农村公路建设项目进度信息通过项目编码关联农村公路建设项目主表
+    models:
+      - 农村公路建设项目进度信息
+      - 农村公路建设项目
+    join_type: many_to_one
+    condition: "农村公路建设项目进度信息.项目编码 = 农村公路建设项目.项目编码"
+  - name: 养护进度_养护项目
+    description: 农村公路养护项目进度信息通过项目编码关联农村公路养护项目主表
+    models:
+      - 农村公路养护项目进度信息
+      - 农村公路养护项目
+    join_type: many_to_one
+    condition: "农村公路养护项目进度信息.项目编码 = 农村公路养护项目.项目编码"
+  - name: 建设进度_日期
+    description: 农村公路建设项目进度信息通过年月代码关联日期代码表获取日期含义
+    models:
+      - 农村公路建设项目进度信息
+      - 日期代码表
+    join_type: many_to_one
+    condition: "农村公路建设项目进度信息.年月代码 = 日期代码表.代码"
+  - name: 养护进度_日期
+    description: 农村公路养护项目进度信息通过年月代码关联日期代码表获取日期含义
+    models:
+      - 农村公路养护项目进度信息
+      - 日期代码表
+    join_type: many_to_one
+    condition: "农村公路养护项目进度信息.年月代码 = 日期代码表.代码"

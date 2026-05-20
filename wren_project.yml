@@ -1,0 +1,7 @@
+schema_version: 3
+name: my_project
+version: '1.0'
+catalog: wren
+schema: dbo
+data_source: mssql
+profile: XinDongAI_Test

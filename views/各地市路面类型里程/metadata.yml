@@ -1,0 +1,17 @@
+name: 各地市路面类型里程
+description: 按地市分组统计各路面类型里程，含水泥混凝土、沥青混凝土、简易铺装和未铺装
+base_table: 全省各县区历年公路基本情况统计表
+statement: |
+  SELECT
+    SUBSTR("行政区划代码", 1, 4) AS "地市代码",
+    MAX("市") AS "地市",
+    "年份",
+    SUM(COALESCE("有铺装路面里程_水泥混凝土", 0)) AS "水泥混凝土里程",
+    SUM(COALESCE("有铺装路面里程_沥青混凝土", 0)) AS "沥青混凝土里程",
+    SUM(COALESCE("简易铺装路面里程", 0)) AS "简易铺装路面里程",
+    SUM(COALESCE("未铺装路面里程", 0)) AS "未铺装路面里程"
+  FROM "全省各县区历年公路基本情况统计表"
+  WHERE "年份" = '{年份}'
+  GROUP BY SUBSTR("行政区划代码", 1, 4), "年份"
+  ORDER BY "地市代码"
+usage_hint: 将 {年份} 替换为目标年份，如 2025

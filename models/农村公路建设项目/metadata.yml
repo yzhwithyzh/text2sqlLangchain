@@ -1,0 +1,135 @@
+name: 农村公路建设项目
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 农村公路建设项目
+columns:
+- name: 填报单位名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 填报单位名称
+- name: 项目编码
+  type: VARCHAR(23)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 项目编码
+- name: 项目名称
+  type: VARCHAR(16)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 项目名称
+- name: 省
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 省
+- name: 市
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 市
+- name: 县
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 县
+- name: 行政区划代码
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 行政区划代码
+- name: 建设类型
+  type: VARCHAR(20)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建设类型
+- name: 计划年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 计划年度
+- name: 总投资(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 总投资(万元)
+- name: 建安费(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建安费(万元)
+- name: 补助上限(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 补助上限(万元)
+- name: 是否省补项目
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 是否省补项目
+- name: 路线代码
+  type: VARCHAR(13)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线代码
+- name: 建设规模(公里)
+  type: DECIMAL(12, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建设规模(公里)
+- name: 建设技术等级
+  type: VARCHAR(8)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建设技术等级
+- name: 建设路面类型
+  type: VARCHAR(24)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建设路面类型
+- name: 建设车道数量
+  type: VARCHAR(30)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 建设车道数量
+cached: false
+properties:
+  description: 农村公路建设项目

@@ -1,0 +1,121 @@
+name: 隧道信息
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 隧道信息
+columns:
+- name: 省
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 省
+- name: 市
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 市
+- name: 县
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 县
+- name: 填报单位名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 填报单位名称
+- name: 路线代码
+  type: VARCHAR(15)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 路线代码
+- name: 路线名称
+  type: VARCHAR(60)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线名称
+- name: 隧道代码
+  type: VARCHAR(15)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道代码
+- name: 隧道入口桩号
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 隧道入口桩号
+- name: 隧道名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道名称
+- name: 隧道按长度分类
+  type: VARCHAR(8)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道按长度分类
+- name: 隧道长度(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道长度(米)
+- name: 隧道净宽(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道净宽(米)
+- name: 隧道净高(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道净高(米)
+- name: 隧道总体评定等级
+  type: VARCHAR(10)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道总体评定等级
+- name: 新建年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 新建年度
+- name: 改造年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 改造年度
+cached: false
+properties:
+  description: 隧道信息

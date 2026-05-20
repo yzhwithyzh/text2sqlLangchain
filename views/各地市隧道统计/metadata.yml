@@ -1,0 +1,23 @@
+name: 各地市隧道统计
+description: 按地市分组统计隧道座数和延米，含按长度分类
+base_table: 全省各县区历年公路基本情况统计表
+statement: |
+  SELECT
+    SUBSTR("行政区划代码", 1, 4) AS "地市代码",
+    MAX("市") AS "地市",
+    "年份",
+    SUM(COALESCE("隧道总座数", 0)) AS "隧道总座数",
+    SUM(COALESCE("隧道总长度", 0)) AS "隧道总长度",
+    SUM(COALESCE("特长隧道数", 0)) AS "特长隧道数",
+    SUM(COALESCE("特长隧道延米", 0)) AS "特长隧道延米",
+    SUM(COALESCE("长隧道数", 0)) AS "长隧道数",
+    SUM(COALESCE("长隧道延米", 0)) AS "长隧道延米",
+    SUM(COALESCE("中隧道数", 0)) AS "中隧道数",
+    SUM(COALESCE("中隧道延米", 0)) AS "中隧道延米",
+    SUM(COALESCE("短隧道数", 0)) AS "短隧道数",
+    SUM(COALESCE("短隧道延米", 0)) AS "短隧道延米"
+  FROM "全省各县区历年公路基本情况统计表"
+  WHERE "年份" = '{年份}'
+  GROUP BY SUBSTR("行政区划代码", 1, 4), "年份"
+  ORDER BY "地市代码"
+usage_hint: 将 {年份} 替换为目标年份，如 2025

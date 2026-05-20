@@ -1,0 +1,184 @@
+name: 路段信息
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 路段信息
+columns:
+- name: 省
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 省
+- name: 市
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 市
+- name: 县
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 县
+- name: 填报单位名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 填报单位名称
+- name: 路线代码
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线代码
+- name: 路线名称
+  type: VARCHAR(60)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线名称
+- name: 路段起点桩号
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 路段起点桩号
+- name: 路段止点桩号
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路段止点桩号
+- name: 路段起点名称
+  type: VARCHAR(60)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路段起点名称
+- name: 路段止点名称
+  type: VARCHAR(60)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路段止点名称
+- name: 管养单位性质
+  type: VARCHAR(30)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 管养单位性质
+- name: 是否城管路段
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 是否城管路段
+- name: 是否断头路路段
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 是否断头路路段
+- name: 技术等级
+  type: VARCHAR(8)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 技术等级
+- name: 车道分类
+  type: VARCHAR(30)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 车道分类
+- name: 面层类型
+  type: VARCHAR(24)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 面层类型
+- name: 路基宽度
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路基宽度
+- name: 路面宽度
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路面宽度
+- name: 里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 里程(公里)
+- name: 可绿化里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 可绿化里程(公里)
+- name: 已绿化里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 已绿化里程(公里)
+- name: 涵洞(道)
+  type: DECIMAL(12, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 涵洞(道)
+- name: 重复路线代码
+  type: VARCHAR(15)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 重复路线代码
+- name: 修建年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 修建年度
+- name: 改建年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 改建年度
+cached: false
+properties:
+  description: 路段信息

@@ -1,0 +1,23 @@
+name: 日期代码表
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 日期代码表
+columns:
+- name: 代码
+  type: VARCHAR(8)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码
+- name: 代码含义
+  type: VARCHAR(20)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码含义
+cached: false
+properties:
+  description: 日期代码表

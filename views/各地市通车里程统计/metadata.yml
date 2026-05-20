@@ -1,0 +1,20 @@
+name: 各地市通车里程统计
+description: 按地市分组统计各技术等级通车里程，含里程合计
+base_table: 全省各县区历年公路基本情况统计表
+statement: |
+  SELECT
+    SUBSTR("行政区划代码", 1, 4) AS "地市代码",
+    MAX("市") AS "地市",
+    "年份",
+    SUM(COALESCE("高速里程", 0)) AS "高速里程",
+    SUM(COALESCE("一级里程", 0)) AS "一级里程",
+    SUM(COALESCE("二级里程", 0)) AS "二级里程",
+    SUM(COALESCE("三级里程", 0)) AS "三级里程",
+    SUM(COALESCE("四级里程", 0)) AS "四级里程",
+    SUM(COALESCE("等外里程", 0)) AS "等外里程",
+    SUM(COALESCE("高速里程",0)+COALESCE("一级里程",0)+COALESCE("二级里程",0)+COALESCE("三级里程",0)+COALESCE("四级里程",0)+COALESCE("等外里程",0)) AS "里程合计"
+  FROM "全省各县区历年公路基本情况统计表"
+  WHERE "年份" = '{年份}'
+  GROUP BY SUBSTR("行政区划代码", 1, 4), "年份"
+  ORDER BY "地市代码"
+usage_hint: 将 {年份} 替换为目标年份，如 2025

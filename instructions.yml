@@ -1,0 +1,71 @@
+version: 2
+instructions:
+  - instruction: 统计汇总类问题（通车里程、桥梁数量、隧道数量、按跨径分、按长度分、按技术状况分）应查[全省各县区历年公路基本情况统计表]。查具体路线/桥梁/隧道明细时查对应明细表（路段信息/桥梁信息/隧道信息）
+    question: 通车里程 桥梁数量 隧道数量 公路统计 桥梁统计 隧道统计
+    is_default: false
+  - instruction: 查询特定桥梁信息、按桥梁名称搜索、查某条路线上的桥梁时，必须查[桥梁信息]表
+    question: 特定桥梁 桥梁名称 某路线桥梁 桥梁明细
+    is_default: false
+  - instruction: 查询特定隧道信息、按隧道名称搜索、查某条路线上的隧道时，必须查[隧道信息]表
+    question: 特定隧道 隧道名称 某路线隧道 隧道明细
+    is_default: false
+  - instruction: 查询具体路线代码(如C000454、Y033、G104)的技术等级、路面类型时，必须查[路段信息]表。路段信息表有[技术等级]字段（值如'四级'、'三级'），统计表没有该字段
+    question: 路线代码 路线信息 路段信息 路段技术等级 路面类型明细
+    is_default: false
+  - instruction: 统计表的[年份]字段是varchar类型，范围约2015-2025。统计表有[年份]字段，但[农村公路建设项目]和[农村公路养护项目]表没有年份字段，它们用[计划年度]
+    question: 年份 历年 计划年度 建设项目年份 养护项目年度
+    is_default: false
+  - instruction: 统计表没有[技术等级]字段，技术等级的里程数据通过高速里程/一级里程/二级里程/三级里程/四级里程/等外里程这些独立字段体现
+    question: 技术等级 公路里程 高速里程 等级里程
+    is_default: false
+  - instruction: 术语区分：'行政等级'指公路管理等级(国道/省道/县道/乡道/村道/专用公路)，对应字段[行政等级代码]；'行政区划'指地理区域(省/市/县)，对应字段[行政区划代码]
+    question: 行政等级 行政区划 各行政等级公路里程
+    is_default: false
+  - instruction: 农村公路 = 县道(X) + 乡道(Y) + 村道(C)
+    question: 农村公路 农村公路里程 县道乡道村道
+    is_default: false
+  - instruction: 国省道 = 国道(G) + 省道(S)
+    question: 国省道 国道省道里程
+    is_default: false
+  - instruction: 技术等级里程合计 = 高速里程+一级里程+二级里程+三级里程+四级里程+等外里程
+    question: 技术等级里程合计 里程合计 公路总里程
+    is_default: false
+  - instruction: 有铺装路面里程 = 有铺装路面里程_水泥混凝土 + 有铺装路面里程_沥青混凝土
+    question: 有铺装路面 铺装路面里程
+    is_default: false
+  - instruction: 危桥 = 四类桥梁 + 五类桥梁
+    question: 危桥 危险桥梁
+    is_default: false
+  - instruction: 桥梁按跨径分：特大桥(>500m)、大桥(>100m)、中桥(>30m)、小桥(≤30m)
+    question: 桥梁按跨径分 特大桥 大桥 中桥 小桥
+    is_default: false
+  - instruction: 隧道按长度分：特长隧道(>3000m)、长隧道(1000-3000m)、中隧道(500-1000m)、短隧道(<500m)
+    question: 隧道按长度分 特长隧道 长隧道 中隧道 短隧道
+    is_default: false
+  - instruction: 桥梁/隧道统计必须同时输出座数和延米两组配对字段，不能只输出座数
+    question: 桥梁统计 隧道统计 桥梁数量 隧道数量
+    is_default: false
+  - instruction: 桥梁按年限分：永久性桥梁、半永久性桥梁、临时性桥梁
+    question: 桥梁按年限分 永久性桥梁 半永久性桥梁 临时性桥梁
+    is_default: false
+  - instruction: 桥梁总座数和隧道总座数必须直接使用表中的[桥梁总座数]、[隧道总座数]字段SUM，不能用分类字段相加替代（分类之和可能不等于总数）
+    question: 桥梁总座数 隧道总座数 桥梁总数 隧道总数
+    is_default: false
+  - instruction: 路面类型统计只需：水泥混凝土 + 沥青混凝土 + 简易铺装 + 未铺装，必须细分水泥和沥青两项分别列出
+    question: 路面类型 铺装路面 未铺装路面 路面里程统计
+    is_default: false
+  - instruction: 路线代码首字母含义：G=国道, S=省道, X=县道, Y=乡道, C=村道
+    question: 路线代码 村道数量 路线信息 路段查询
+    is_default: false
+  - instruction: 查某路线上特定名称的桥梁时，必须同时用路线代码和桥梁名称两个条件过滤
+    question: 某路线桥梁 桥梁名称查询 特定桥梁信息
+    is_default: false
+  - instruction: 建设/养护项目表本身就是农村公路项目，不需要额外加路线代码过滤条件
+    question: 农村公路建设项目 农村公路养护项目 建设项目统计 养护项目统计
+    is_default: false
+  - instruction: 完工判断：取目标年份内每个项目最新月的进度记录（MAX年月代码），再看工程状态 IN ('施工完成','交工','竣工')，不能用='完工'
+    question: 完工判断 完工项目 完工数量 完工率
+    is_default: false
+  - instruction: 进度信息表时间筛选用[年月代码]字段（LEFT([年月代码],4)='2022'），不要用[年月]字段
+    question: 进度信息 年月代码 项目进度 月度进度
+    is_default: false

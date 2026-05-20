@@ -1,0 +1,772 @@
+name: 全省各县区历年公路基本情况统计表
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 全省各县区历年公路基本情况统计表
+columns:
+- name: 省
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 省
+- name: 市
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 市
+- name: 县
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 县
+- name: 行政区划代码
+  type: VARCHAR(12)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 行政区划代码
+- name: 年份
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 年份
+- name: 行政等级代码
+  type: VARCHAR(2)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 行政等级代码
+- name: 行政等级
+  type: VARCHAR(12)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 行政等级
+- name: 公路通车里程
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 公路通车里程
+- name: 高速里程
+  type: DECIMAL(17, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 高速里程
+- name: 高速四车道里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 高速四车道里程
+- name: 高速六车道里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 高速六车道里程
+- name: 高速八车道及以上里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 高速八车道及以上里程
+- name: 一级里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一级里程
+- name: 二级里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 二级里程
+- name: 一幅高速里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一幅高速里程
+- name: 三级里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 三级里程
+- name: 四级里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四级里程
+- name: 等外里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 等外里程
+- name: 有铺装路面里程_水泥混凝土
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 有铺装路面里程_水泥混凝土
+- name: 有铺装路面里程_沥青混凝土
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 有铺装路面里程_沥青混凝土
+- name: 简易铺装路面里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 简易铺装路面里程
+- name: 沥青贯入式
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 沥青贯入式
+- name: 沥青碎石
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 沥青碎石
+- name: 沥青表面处治
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 沥青表面处治
+- name: 未铺装路面里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 未铺装路面里程
+- name: 砂石路面
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 砂石路面
+- name: 弹石路面
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 弹石路面
+- name: 其他粒料
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 其他粒料
+- name: 石质路面
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 石质路面
+- name: 渣石路面
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 渣石路面
+- name: 砖铺路面
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 砖铺路面
+- name: 砼预制块
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 砼预制块
+- name: 无路面里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 无路面里程
+- name: 晴雨通车里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 晴雨通车里程
+- name: 断头路里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 断头路里程
+- name: 已实施GBM里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 已实施GBM里程(公里)
+- name: 已实施文明样板路的里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 已实施文明样板路的里程(公里)
+- name: 重复里程
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 重复里程
+- name: 城管里程
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 城管里程
+- name: 养护里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 养护里程(公里)
+- name: 可绿化里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 可绿化里程(公里)
+- name: 已绿化里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 已绿化里程(公里)
+- name: 桥梁总座数
+  type: DECIMAL(11, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁总座数
+- name: 桥梁总长度
+  type: DECIMAL(14, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁总长度
+- name: 危桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 危桥座数
+- name: 危桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 危桥延米
+- name: 永久性桥梁座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 永久性桥梁座数
+- name: 永久性桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 永久性桥梁延米
+- name: 半永久性桥梁座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 半永久性桥梁座数
+- name: 半永久性桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 半永久性桥梁延米
+- name: 临时性桥梁座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 临时性桥梁座数
+- name: 临时性桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 临时性桥梁延米
+- name: 特大桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 特大桥座数
+- name: 特大桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 特大桥延米
+- name: 大桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 大桥座数
+- name: 大桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 大桥延米
+- name: 中桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 中桥座数
+- name: 中桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 中桥延米
+- name: 小桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 小桥座数
+- name: 小桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 小桥延米
+- name: 互通式立交桥座数
+  type: DECIMAL(9, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 互通式立交桥座数
+- name: 互通式立交桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 互通式立交桥延米
+- name: 涵洞(道)
+  type: DECIMAL(12, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 涵洞(道)
+- name: 涵洞(米)
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 涵洞(米)
+- name: 公铁立交桥座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 公铁立交桥座数
+- name: 公铁立交桥延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 公铁立交桥延米
+- name: 匝道(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 匝道(公里)
+- name: 匝道(平米)
+  type: DECIMAL(15, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 匝道(平米)
+- name: 渡口数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 渡口数
+- name: 机动渡口数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 机动渡口数
+- name: 垭口
+  type: DECIMAL(5, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 垭口
+- name: 一类桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一类桥梁座数
+- name: 一类桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一类桥梁延米
+- name: 二类桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 二类桥梁座数
+- name: 二类桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 二类桥梁延米
+- name: 三类桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 三类桥梁座数
+- name: 三类桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 三类桥梁延米
+- name: 四类桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四类桥梁座数
+- name: 四类桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四类桥梁延米
+- name: 五类桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 五类桥梁座数
+- name: 五类桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 五类桥梁延米
+- name: 未评定桥梁座数
+  type: DECIMAL(6, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 未评定桥梁座数
+- name: 未评定桥梁延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 未评定桥梁延米
+- name: 隧道总座数
+  type: DECIMAL(10, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道总座数
+- name: 隧道总长度
+  type: DECIMAL(15, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 隧道总长度
+- name: 水下隧道数
+  type: DECIMAL(5, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 水下隧道数
+- name: 水下隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 水下隧道延米
+- name: 特长隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 特长隧道数
+- name: 特长隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 特长隧道延米
+- name: 长隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 长隧道数
+- name: 长隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 长隧道延米
+- name: 中隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 中隧道数
+- name: 中隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 中隧道延米
+- name: 短隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 短隧道数
+- name: 短隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 短隧道延米
+- name: 四五类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四五类隧道数
+- name: 四五类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四五类隧道延米
+- name: 一类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一类隧道数
+- name: 一类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 一类隧道延米
+- name: 二类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 二类隧道数
+- name: 二类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 二类隧道延米
+- name: 三类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 三类隧道数
+- name: 三类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 三类隧道延米
+- name: 四类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四类隧道数
+- name: 四类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 四类隧道延米
+- name: 五类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 五类隧道数
+- name: 五类隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 五类隧道延米
+- name: 未评定类隧道数
+  type: DECIMAL(7, 0)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 未评定类隧道数
+- name: 未评定隧道延米
+  type: DECIMAL(12, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 未评定隧道延米
+cached: false
+properties:
+  description: 全省各县区历年公路基本情况统计表

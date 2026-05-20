@@ -1,0 +1,184 @@
+name: 桥梁信息
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 桥梁信息
+columns:
+- name: 省
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 省
+- name: 市
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 市
+- name: 县
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 县
+- name: 填报单位名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 填报单位名称
+- name: 路线代码
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线代码
+- name: 路线名称
+  type: VARCHAR(60)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 路线名称
+- name: 桥梁代码
+  type: VARCHAR(15)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁代码
+- name: 桥梁中心桩号
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 桥梁中心桩号
+- name: 桥梁名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁名称
+- name: 跨越地物类型
+  type: VARCHAR(100)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 跨越地物类型
+- name: 按使用年限分
+  type: VARCHAR(14)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 按使用年限分
+- name: 桥梁跨径分类
+  type: VARCHAR(6)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁跨径分类
+- name: 技术状况评定
+  type: VARCHAR(20)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 技术状况评定
+- name: 是否公铁立交
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 是否公铁立交
+- name: 立交桥类别
+  type: VARCHAR(12)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 立交桥类别
+- name: 是否宽路窄桥
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 是否宽路窄桥
+- name: 桥梁全长(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁全长(米)
+- name: 跨径总长(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 跨径总长(米)
+- name: 单孔最大跨径(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 单孔最大跨径(米)
+- name: 桥梁全宽(米)
+  type: DECIMAL(18, 2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 桥梁全宽(米)
+- name: 上部结构类型
+  type: VARCHAR(30)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 上部结构类型
+- name: 设计荷载等级
+  type: VARCHAR(16)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 设计荷载等级
+- name: 管养单位性质
+  type: VARCHAR(30)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 管养单位性质
+- name: 修建年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 修建年度
+- name: 改建年度
+  type: VARCHAR(4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 改建年度
+cached: false
+properties:
+  description: 桥梁信息

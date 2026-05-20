@@ -1,0 +1,23 @@
+name: 公路行政等级代码表
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 公路行政等级代码表
+columns:
+- name: 代码
+  type: VARCHAR(2)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码
+- name: 代码含义
+  type: VARCHAR(12)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码含义
+cached: false
+properties:
+  description: 公路行政等级代码表

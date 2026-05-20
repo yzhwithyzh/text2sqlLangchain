@@ -1,0 +1,9 @@
+local_models/
+_bmad/
+_bmad-output/
+.claude/
+.venv/
+.wren/
+.env
+__pycache__/
+*.pyc

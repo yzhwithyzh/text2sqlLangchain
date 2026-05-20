@@ -1,0 +1,23 @@
+name: 行政区划代码表
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 行政区划代码表
+columns:
+- name: 代码
+  type: VARCHAR(12)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码
+- name: 代码含义
+  type: VARCHAR(50)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 代码含义
+cached: false
+properties:
+  description: 行政区划代码表

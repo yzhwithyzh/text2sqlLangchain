@@ -1,0 +1,2729 @@
+{
+  "catalog": "wren",
+  "schema": "dbo",
+  "models": [
+    {
+      "name": "全省各县区历年公路基本情况统计表",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "全省各县区历年公路基本情况统计表"
+      },
+      "columns": [
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "行政区划代码",
+          "type": "VARCHAR(12)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "行政区划代码"
+          }
+        },
+        {
+          "name": "年份",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "年份"
+          }
+        },
+        {
+          "name": "行政等级代码",
+          "type": "VARCHAR(2)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "行政等级代码"
+          }
+        },
+        {
+          "name": "行政等级",
+          "type": "VARCHAR(12)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "行政等级"
+          }
+        },
+        {
+          "name": "公路通车里程",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "公路通车里程"
+          }
+        },
+        {
+          "name": "高速里程",
+          "type": "DECIMAL(17, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "高速里程"
+          }
+        },
+        {
+          "name": "高速四车道里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "高速四车道里程"
+          }
+        },
+        {
+          "name": "高速六车道里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "高速六车道里程"
+          }
+        },
+        {
+          "name": "高速八车道及以上里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "高速八车道及以上里程"
+          }
+        },
+        {
+          "name": "一级里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一级里程"
+          }
+        },
+        {
+          "name": "二级里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "二级里程"
+          }
+        },
+        {
+          "name": "一幅高速里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一幅高速里程"
+          }
+        },
+        {
+          "name": "三级里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "三级里程"
+          }
+        },
+        {
+          "name": "四级里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四级里程"
+          }
+        },
+        {
+          "name": "等外里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "等外里程"
+          }
+        },
+        {
+          "name": "有铺装路面里程_水泥混凝土",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "有铺装路面里程_水泥混凝土"
+          }
+        },
+        {
+          "name": "有铺装路面里程_沥青混凝土",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "有铺装路面里程_沥青混凝土"
+          }
+        },
+        {
+          "name": "简易铺装路面里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "简易铺装路面里程"
+          }
+        },
+        {
+          "name": "沥青贯入式",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "沥青贯入式"
+          }
+        },
+        {
+          "name": "沥青碎石",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "沥青碎石"
+          }
+        },
+        {
+          "name": "沥青表面处治",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "沥青表面处治"
+          }
+        },
+        {
+          "name": "未铺装路面里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "未铺装路面里程"
+          }
+        },
+        {
+          "name": "砂石路面",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "砂石路面"
+          }
+        },
+        {
+          "name": "弹石路面",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "弹石路面"
+          }
+        },
+        {
+          "name": "其他粒料",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "其他粒料"
+          }
+        },
+        {
+          "name": "石质路面",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "石质路面"
+          }
+        },
+        {
+          "name": "渣石路面",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "渣石路面"
+          }
+        },
+        {
+          "name": "砖铺路面",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "砖铺路面"
+          }
+        },
+        {
+          "name": "砼预制块",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "砼预制块"
+          }
+        },
+        {
+          "name": "无路面里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "无路面里程"
+          }
+        },
+        {
+          "name": "晴雨通车里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "晴雨通车里程"
+          }
+        },
+        {
+          "name": "断头路里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "断头路里程"
+          }
+        },
+        {
+          "name": "已实施GBM里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "已实施GBM里程(公里)"
+          }
+        },
+        {
+          "name": "已实施文明样板路的里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "已实施文明样板路的里程(公里)"
+          }
+        },
+        {
+          "name": "重复里程",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "重复里程"
+          }
+        },
+        {
+          "name": "城管里程",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "城管里程"
+          }
+        },
+        {
+          "name": "养护里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "养护里程(公里)"
+          }
+        },
+        {
+          "name": "可绿化里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "可绿化里程(公里)"
+          }
+        },
+        {
+          "name": "已绿化里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "已绿化里程(公里)"
+          }
+        },
+        {
+          "name": "桥梁总座数",
+          "type": "DECIMAL(11, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁总座数"
+          }
+        },
+        {
+          "name": "桥梁总长度",
+          "type": "DECIMAL(14, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁总长度"
+          }
+        },
+        {
+          "name": "危桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "危桥座数"
+          }
+        },
+        {
+          "name": "危桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "危桥延米"
+          }
+        },
+        {
+          "name": "永久性桥梁座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "永久性桥梁座数"
+          }
+        },
+        {
+          "name": "永久性桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "永久性桥梁延米"
+          }
+        },
+        {
+          "name": "半永久性桥梁座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "半永久性桥梁座数"
+          }
+        },
+        {
+          "name": "半永久性桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "半永久性桥梁延米"
+          }
+        },
+        {
+          "name": "临时性桥梁座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "临时性桥梁座数"
+          }
+        },
+        {
+          "name": "临时性桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "临时性桥梁延米"
+          }
+        },
+        {
+          "name": "特大桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "特大桥座数"
+          }
+        },
+        {
+          "name": "特大桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "特大桥延米"
+          }
+        },
+        {
+          "name": "大桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "大桥座数"
+          }
+        },
+        {
+          "name": "大桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "大桥延米"
+          }
+        },
+        {
+          "name": "中桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "中桥座数"
+          }
+        },
+        {
+          "name": "中桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "中桥延米"
+          }
+        },
+        {
+          "name": "小桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "小桥座数"
+          }
+        },
+        {
+          "name": "小桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "小桥延米"
+          }
+        },
+        {
+          "name": "互通式立交桥座数",
+          "type": "DECIMAL(9, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "互通式立交桥座数"
+          }
+        },
+        {
+          "name": "互通式立交桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "互通式立交桥延米"
+          }
+        },
+        {
+          "name": "涵洞(道)",
+          "type": "DECIMAL(12, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "涵洞(道)"
+          }
+        },
+        {
+          "name": "涵洞(米)",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "涵洞(米)"
+          }
+        },
+        {
+          "name": "公铁立交桥座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "公铁立交桥座数"
+          }
+        },
+        {
+          "name": "公铁立交桥延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "公铁立交桥延米"
+          }
+        },
+        {
+          "name": "匝道(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "匝道(公里)"
+          }
+        },
+        {
+          "name": "匝道(平米)",
+          "type": "DECIMAL(15, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "匝道(平米)"
+          }
+        },
+        {
+          "name": "渡口数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "渡口数"
+          }
+        },
+        {
+          "name": "机动渡口数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "机动渡口数"
+          }
+        },
+        {
+          "name": "垭口",
+          "type": "DECIMAL(5, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "垭口"
+          }
+        },
+        {
+          "name": "一类桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一类桥梁座数"
+          }
+        },
+        {
+          "name": "一类桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一类桥梁延米"
+          }
+        },
+        {
+          "name": "二类桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "二类桥梁座数"
+          }
+        },
+        {
+          "name": "二类桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "二类桥梁延米"
+          }
+        },
+        {
+          "name": "三类桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "三类桥梁座数"
+          }
+        },
+        {
+          "name": "三类桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "三类桥梁延米"
+          }
+        },
+        {
+          "name": "四类桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四类桥梁座数"
+          }
+        },
+        {
+          "name": "四类桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四类桥梁延米"
+          }
+        },
+        {
+          "name": "五类桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "五类桥梁座数"
+          }
+        },
+        {
+          "name": "五类桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "五类桥梁延米"
+          }
+        },
+        {
+          "name": "未评定桥梁座数",
+          "type": "DECIMAL(6, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "未评定桥梁座数"
+          }
+        },
+        {
+          "name": "未评定桥梁延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "未评定桥梁延米"
+          }
+        },
+        {
+          "name": "隧道总座数",
+          "type": "DECIMAL(10, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道总座数"
+          }
+        },
+        {
+          "name": "隧道总长度",
+          "type": "DECIMAL(15, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道总长度"
+          }
+        },
+        {
+          "name": "水下隧道数",
+          "type": "DECIMAL(5, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "水下隧道数"
+          }
+        },
+        {
+          "name": "水下隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "水下隧道延米"
+          }
+        },
+        {
+          "name": "特长隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "特长隧道数"
+          }
+        },
+        {
+          "name": "特长隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "特长隧道延米"
+          }
+        },
+        {
+          "name": "长隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "长隧道数"
+          }
+        },
+        {
+          "name": "长隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "长隧道延米"
+          }
+        },
+        {
+          "name": "中隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "中隧道数"
+          }
+        },
+        {
+          "name": "中隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "中隧道延米"
+          }
+        },
+        {
+          "name": "短隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "短隧道数"
+          }
+        },
+        {
+          "name": "短隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "短隧道延米"
+          }
+        },
+        {
+          "name": "四五类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四五类隧道数"
+          }
+        },
+        {
+          "name": "四五类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四五类隧道延米"
+          }
+        },
+        {
+          "name": "一类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一类隧道数"
+          }
+        },
+        {
+          "name": "一类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "一类隧道延米"
+          }
+        },
+        {
+          "name": "二类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "二类隧道数"
+          }
+        },
+        {
+          "name": "二类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "二类隧道延米"
+          }
+        },
+        {
+          "name": "三类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "三类隧道数"
+          }
+        },
+        {
+          "name": "三类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "三类隧道延米"
+          }
+        },
+        {
+          "name": "四类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四类隧道数"
+          }
+        },
+        {
+          "name": "四类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "四类隧道延米"
+          }
+        },
+        {
+          "name": "五类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "五类隧道数"
+          }
+        },
+        {
+          "name": "五类隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "五类隧道延米"
+          }
+        },
+        {
+          "name": "未评定类隧道数",
+          "type": "DECIMAL(7, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "未评定类隧道数"
+          }
+        },
+        {
+          "name": "未评定隧道延米",
+          "type": "DECIMAL(12, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "未评定隧道延米"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "全省各县区历年公路基本情况统计表"
+      }
+    },
+    {
+      "name": "公路行政等级代码表",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "公路行政等级代码表"
+      },
+      "columns": [
+        {
+          "name": "代码",
+          "type": "VARCHAR(2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码"
+          }
+        },
+        {
+          "name": "代码含义",
+          "type": "VARCHAR(12)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码含义"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "公路行政等级代码表"
+      }
+    },
+    {
+      "name": "农村公路养护项目",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "农村公路养护项目"
+      },
+      "columns": [
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "项目编码",
+          "type": "VARCHAR(23)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目编码"
+          }
+        },
+        {
+          "name": "项目名称",
+          "type": "VARCHAR(16)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目名称"
+          }
+        },
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "行政区划代码",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "行政区划代码"
+          }
+        },
+        {
+          "name": "工程类别代码",
+          "type": "VARCHAR(2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "工程类别代码"
+          }
+        },
+        {
+          "name": "工程类别名称",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "工程类别名称"
+          }
+        },
+        {
+          "name": "计划年度",
+          "type": "VARCHAR(10)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "计划年度"
+          }
+        },
+        {
+          "name": "路线代码",
+          "type": "VARCHAR(13)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线代码"
+          }
+        },
+        {
+          "name": "路线名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线名称"
+          }
+        },
+        {
+          "name": "起点桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "起点桩号"
+          }
+        },
+        {
+          "name": "止点桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "止点桩号"
+          }
+        },
+        {
+          "name": "项目里程",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目里程"
+          }
+        },
+        {
+          "name": "项目总投资(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目总投资(万)"
+          }
+        },
+        {
+          "name": "批复造价不含征迁费用(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "批复造价不含征迁费用(万)"
+          }
+        },
+        {
+          "name": "项目类型代码",
+          "type": "VARCHAR(2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目类型代码"
+          }
+        },
+        {
+          "name": "项目类型名称",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目类型名称"
+          }
+        },
+        {
+          "name": "政府还贷二级路取消收费补助资金(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "政府还贷二级路取消收费补助资金(万)"
+          }
+        },
+        {
+          "name": "省成品油税补助(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省成品油税补助(万)"
+          }
+        },
+        {
+          "name": "地市级财政投入额(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "地市级财政投入额(万)"
+          }
+        },
+        {
+          "name": "县级财政投入额(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县级财政投入额(万)"
+          }
+        },
+        {
+          "name": "其它资金投入额(万)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "其它资金投入额(万)"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "农村公路养护项目"
+      }
+    },
+    {
+      "name": "农村公路养护项目进度信息",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "农村公路养护项目进度信息"
+      },
+      "columns": [
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "项目编码",
+          "type": "VARCHAR(23)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目编码"
+          }
+        },
+        {
+          "name": "年月代码",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "年月代码"
+          }
+        },
+        {
+          "name": "年月",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "年月"
+          }
+        },
+        {
+          "name": "工程状态",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "工程状态"
+          }
+        },
+        {
+          "name": "当月完成投资(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月完成投资(万元)"
+          }
+        },
+        {
+          "name": "当月完成里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月完成里程(公里)"
+          }
+        },
+        {
+          "name": "当月支出中央车购税(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月支出中央车购税(万元)"
+          }
+        },
+        {
+          "name": "当月支出省成品油税补助(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月支出省成品油税补助(万元)"
+          }
+        },
+        {
+          "name": "当月支出政府还贷二级路取消收费补助资金(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月支出政府还贷二级路取消收费补助资金(万元)"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "农村公路养护项目进度信息"
+      }
+    },
+    {
+      "name": "农村公路建设项目",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "农村公路建设项目"
+      },
+      "columns": [
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "项目编码",
+          "type": "VARCHAR(23)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目编码"
+          }
+        },
+        {
+          "name": "项目名称",
+          "type": "VARCHAR(16)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目名称"
+          }
+        },
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "行政区划代码",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "行政区划代码"
+          }
+        },
+        {
+          "name": "建设类型",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建设类型"
+          }
+        },
+        {
+          "name": "计划年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "计划年度"
+          }
+        },
+        {
+          "name": "总投资(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "总投资(万元)"
+          }
+        },
+        {
+          "name": "建安费(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建安费(万元)"
+          }
+        },
+        {
+          "name": "补助上限(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "补助上限(万元)"
+          }
+        },
+        {
+          "name": "是否省补项目",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "是否省补项目"
+          }
+        },
+        {
+          "name": "路线代码",
+          "type": "VARCHAR(13)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线代码"
+          }
+        },
+        {
+          "name": "建设规模(公里)",
+          "type": "DECIMAL(12, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建设规模(公里)"
+          }
+        },
+        {
+          "name": "建设技术等级",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建设技术等级"
+          }
+        },
+        {
+          "name": "建设路面类型",
+          "type": "VARCHAR(24)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建设路面类型"
+          }
+        },
+        {
+          "name": "建设车道数量",
+          "type": "VARCHAR(30)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "建设车道数量"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "农村公路建设项目"
+      }
+    },
+    {
+      "name": "农村公路建设项目进度信息",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "农村公路建设项目进度信息"
+      },
+      "columns": [
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "项目编码",
+          "type": "VARCHAR(23)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "项目编码"
+          }
+        },
+        {
+          "name": "年月代码",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "年月代码"
+          }
+        },
+        {
+          "name": "年月",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "年月"
+          }
+        },
+        {
+          "name": "工程状态",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "工程状态"
+          }
+        },
+        {
+          "name": "当月完成投资(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月完成投资(万元)"
+          }
+        },
+        {
+          "name": "当月完成里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月完成里程(公里)"
+          }
+        },
+        {
+          "name": "当月支出中央车购税(万元)",
+          "type": "DECIMAL(18, 4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "当月支出中央车购税(万元)"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "农村公路建设项目进度信息"
+      }
+    },
+    {
+      "name": "建设项目进度状态代码表",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "建设项目进度状态代码表"
+      },
+      "columns": [
+        {
+          "name": "代码",
+          "type": "VARCHAR(10)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码"
+          }
+        },
+        {
+          "name": "代码含义",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码含义"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "建设项目进度状态代码表"
+      }
+    },
+    {
+      "name": "日期代码表",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "日期代码表"
+      },
+      "columns": [
+        {
+          "name": "代码",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码"
+          }
+        },
+        {
+          "name": "代码含义",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码含义"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "日期代码表"
+      }
+    },
+    {
+      "name": "桥梁信息",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "桥梁信息"
+      },
+      "columns": [
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "路线代码",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线代码"
+          }
+        },
+        {
+          "name": "路线名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线名称"
+          }
+        },
+        {
+          "name": "桥梁代码",
+          "type": "VARCHAR(15)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁代码"
+          }
+        },
+        {
+          "name": "桥梁中心桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁中心桩号"
+          }
+        },
+        {
+          "name": "桥梁名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁名称"
+          }
+        },
+        {
+          "name": "跨越地物类型",
+          "type": "VARCHAR(100)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "跨越地物类型"
+          }
+        },
+        {
+          "name": "按使用年限分",
+          "type": "VARCHAR(14)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "按使用年限分"
+          }
+        },
+        {
+          "name": "桥梁跨径分类",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁跨径分类"
+          }
+        },
+        {
+          "name": "技术状况评定",
+          "type": "VARCHAR(20)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "技术状况评定"
+          }
+        },
+        {
+          "name": "是否公铁立交",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "是否公铁立交"
+          }
+        },
+        {
+          "name": "立交桥类别",
+          "type": "VARCHAR(12)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "立交桥类别"
+          }
+        },
+        {
+          "name": "是否宽路窄桥",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "是否宽路窄桥"
+          }
+        },
+        {
+          "name": "桥梁全长(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁全长(米)"
+          }
+        },
+        {
+          "name": "跨径总长(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "跨径总长(米)"
+          }
+        },
+        {
+          "name": "单孔最大跨径(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "单孔最大跨径(米)"
+          }
+        },
+        {
+          "name": "桥梁全宽(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "桥梁全宽(米)"
+          }
+        },
+        {
+          "name": "上部结构类型",
+          "type": "VARCHAR(30)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "上部结构类型"
+          }
+        },
+        {
+          "name": "设计荷载等级",
+          "type": "VARCHAR(16)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "设计荷载等级"
+          }
+        },
+        {
+          "name": "管养单位性质",
+          "type": "VARCHAR(30)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "管养单位性质"
+          }
+        },
+        {
+          "name": "修建年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "修建年度"
+          }
+        },
+        {
+          "name": "改建年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "改建年度"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "桥梁信息"
+      }
+    },
+    {
+      "name": "行政区划代码表",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "行政区划代码表"
+      },
+      "columns": [
+        {
+          "name": "代码",
+          "type": "VARCHAR(12)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码"
+          }
+        },
+        {
+          "name": "代码含义",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "代码含义"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "行政区划代码表"
+      }
+    },
+    {
+      "name": "路段信息",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "路段信息"
+      },
+      "columns": [
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "路线代码",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线代码"
+          }
+        },
+        {
+          "name": "路线名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线名称"
+          }
+        },
+        {
+          "name": "路段起点桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路段起点桩号"
+          }
+        },
+        {
+          "name": "路段止点桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路段止点桩号"
+          }
+        },
+        {
+          "name": "路段起点名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路段起点名称"
+          }
+        },
+        {
+          "name": "路段止点名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路段止点名称"
+          }
+        },
+        {
+          "name": "管养单位性质",
+          "type": "VARCHAR(30)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "管养单位性质"
+          }
+        },
+        {
+          "name": "是否城管路段",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "是否城管路段"
+          }
+        },
+        {
+          "name": "是否断头路路段",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "是否断头路路段"
+          }
+        },
+        {
+          "name": "技术等级",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "技术等级"
+          }
+        },
+        {
+          "name": "车道分类",
+          "type": "VARCHAR(30)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "车道分类"
+          }
+        },
+        {
+          "name": "面层类型",
+          "type": "VARCHAR(24)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "面层类型"
+          }
+        },
+        {
+          "name": "路基宽度",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路基宽度"
+          }
+        },
+        {
+          "name": "路面宽度",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路面宽度"
+          }
+        },
+        {
+          "name": "里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "里程(公里)"
+          }
+        },
+        {
+          "name": "可绿化里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "可绿化里程(公里)"
+          }
+        },
+        {
+          "name": "已绿化里程(公里)",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "已绿化里程(公里)"
+          }
+        },
+        {
+          "name": "涵洞(道)",
+          "type": "DECIMAL(12, 0)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "涵洞(道)"
+          }
+        },
+        {
+          "name": "重复路线代码",
+          "type": "VARCHAR(15)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "重复路线代码"
+          }
+        },
+        {
+          "name": "修建年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "修建年度"
+          }
+        },
+        {
+          "name": "改建年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "改建年度"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "路段信息"
+      }
+    },
+    {
+      "name": "隧道信息",
+      "tableReference": {
+        "catalog": "",
+        "schema": "dbo",
+        "table": "隧道信息"
+      },
+      "columns": [
+        {
+          "name": "省",
+          "type": "VARCHAR(6)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "省"
+          }
+        },
+        {
+          "name": "市",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "市"
+          }
+        },
+        {
+          "name": "县",
+          "type": "VARCHAR(50)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "县"
+          }
+        },
+        {
+          "name": "填报单位名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "填报单位名称"
+          }
+        },
+        {
+          "name": "路线代码",
+          "type": "VARCHAR(15)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线代码"
+          }
+        },
+        {
+          "name": "路线名称",
+          "type": "VARCHAR(60)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "路线名称"
+          }
+        },
+        {
+          "name": "隧道代码",
+          "type": "VARCHAR(15)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道代码"
+          }
+        },
+        {
+          "name": "隧道入口桩号",
+          "type": "DECIMAL(18, 3)",
+          "isCalculated": false,
+          "notNull": true,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道入口桩号"
+          }
+        },
+        {
+          "name": "隧道名称",
+          "type": "VARCHAR(40)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道名称"
+          }
+        },
+        {
+          "name": "隧道按长度分类",
+          "type": "VARCHAR(8)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道按长度分类"
+          }
+        },
+        {
+          "name": "隧道长度(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道长度(米)"
+          }
+        },
+        {
+          "name": "隧道净宽(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道净宽(米)"
+          }
+        },
+        {
+          "name": "隧道净高(米)",
+          "type": "DECIMAL(18, 2)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道净高(米)"
+          }
+        },
+        {
+          "name": "隧道总体评定等级",
+          "type": "VARCHAR(10)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "隧道总体评定等级"
+          }
+        },
+        {
+          "name": "新建年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "新建年度"
+          }
+        },
+        {
+          "name": "改造年度",
+          "type": "VARCHAR(4)",
+          "isCalculated": false,
+          "notNull": false,
+          "isPrimaryKey": false,
+          "properties": {
+            "description": "改造年度"
+          }
+        }
+      ],
+      "cached": false,
+      "properties": {
+        "description": "隧道信息"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "name": "统计表_行政区划",
+      "description": "全省各县区历年公路基本情况统计表通过行政区划代码关联行政区划代码表，获取省市县名称",
+      "models": [
+        "全省各县区历年公路基本情况统计表",
+        "行政区划代码表"
+      ],
+      "joinType": "many_to_one",
+      "condition": "全省各县区历年公路基本情况统计表.行政区划代码 = 行政区划代码表.代码"
+    },
+    {
+      "name": "建设项目_行政区划",
+      "description": "农村公路建设项目通过行政区划代码关联行政区划代码表",
+      "models": [
+        "农村公路建设项目",
+        "行政区划代码表"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路建设项目.行政区划代码 = 行政区划代码表.代码"
+    },
+    {
+      "name": "养护项目_行政区划",
+      "description": "农村公路养护项目通过行政区划代码关联行政区划代码表",
+      "models": [
+        "农村公路养护项目",
+        "行政区划代码表"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路养护项目.行政区划代码 = 行政区划代码表.代码"
+    },
+    {
+      "name": "建设进度_建设项目",
+      "description": "农村公路建设项目进度信息通过项目编码关联农村公路建设项目主表",
+      "models": [
+        "农村公路建设项目进度信息",
+        "农村公路建设项目"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路建设项目进度信息.项目编码 = 农村公路建设项目.项目编码"
+    },
+    {
+      "name": "养护进度_养护项目",
+      "description": "农村公路养护项目进度信息通过项目编码关联农村公路养护项目主表",
+      "models": [
+        "农村公路养护项目进度信息",
+        "农村公路养护项目"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路养护项目进度信息.项目编码 = 农村公路养护项目.项目编码"
+    },
+    {
+      "name": "建设进度_日期",
+      "description": "农村公路建设项目进度信息通过年月代码关联日期代码表获取日期含义",
+      "models": [
+        "农村公路建设项目进度信息",
+        "日期代码表"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路建设项目进度信息.年月代码 = 日期代码表.代码"
+    },
+    {
+      "name": "养护进度_日期",
+      "description": "农村公路养护项目进度信息通过年月代码关联日期代码表获取日期含义",
+      "models": [
+        "农村公路养护项目进度信息",
+        "日期代码表"
+      ],
+      "joinType": "many_to_one",
+      "condition": "农村公路养护项目进度信息.年月代码 = 日期代码表.代码"
+    }
+  ],
+  "views": [
+    {
+      "name": "各地市桥梁统计",
+      "description": "按地市分组统计桥梁座数和延米，含按跨径分和按技术状况分",
+      "baseTable": "全省各县区历年公路基本情况统计表",
+      "statement": "SELECT\n  SUBSTR(\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(\"市\") AS \"地市\",\n  \"年份\",\n  SUM(COALESCE(\"桥梁总座数\", 0)) AS \"桥梁总座数\",\n  SUM(COALESCE(\"桥梁总长度\", 0)) AS \"桥梁总长度\",\n  SUM(COALESCE(\"特大桥座数\", 0)) AS \"特大桥座数\",\n  SUM(COALESCE(\"特大桥延米\", 0)) AS \"特大桥延米\",\n  SUM(COALESCE(\"大桥座数\", 0)) AS \"大桥座数\",\n  SUM(COALESCE(\"大桥延米\", 0)) AS \"大桥延米\",\n  SUM(COALESCE(\"中桥座数\", 0)) AS \"中桥座数\",\n  SUM(COALESCE(\"中桥延米\", 0)) AS \"中桥延米\",\n  SUM(COALESCE(\"小桥座数\", 0)) AS \"小桥座数\",\n  SUM(COALESCE(\"小桥延米\", 0)) AS \"小桥延米\"\nFROM \"全省各县区历年公路基本情况统计表\"\nWHERE \"年份\" = '{年份}'\nGROUP BY SUBSTR(\"行政区划代码\", 1, 4), \"年份\"\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {年份} 替换为目标年份，如 2025"
+    },
+    {
+      "name": "各地市路面类型里程",
+      "description": "按地市分组统计各路面类型里程，含水泥混凝土、沥青混凝土、简易铺装和未铺装",
+      "baseTable": "全省各县区历年公路基本情况统计表",
+      "statement": "SELECT\n  SUBSTR(\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(\"市\") AS \"地市\",\n  \"年份\",\n  SUM(COALESCE(\"有铺装路面里程_水泥混凝土\", 0)) AS \"水泥混凝土里程\",\n  SUM(COALESCE(\"有铺装路面里程_沥青混凝土\", 0)) AS \"沥青混凝土里程\",\n  SUM(COALESCE(\"简易铺装路面里程\", 0)) AS \"简易铺装路面里程\",\n  SUM(COALESCE(\"未铺装路面里程\", 0)) AS \"未铺装路面里程\"\nFROM \"全省各县区历年公路基本情况统计表\"\nWHERE \"年份\" = '{年份}'\nGROUP BY SUBSTR(\"行政区划代码\", 1, 4), \"年份\"\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {年份} 替换为目标年份，如 2025"
+    },
+    {
+      "name": "各地市通车里程统计",
+      "description": "按地市分组统计各技术等级通车里程，含里程合计",
+      "baseTable": "全省各县区历年公路基本情况统计表",
+      "statement": "SELECT\n  SUBSTR(\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(\"市\") AS \"地市\",\n  \"年份\",\n  SUM(COALESCE(\"高速里程\", 0)) AS \"高速里程\",\n  SUM(COALESCE(\"一级里程\", 0)) AS \"一级里程\",\n  SUM(COALESCE(\"二级里程\", 0)) AS \"二级里程\",\n  SUM(COALESCE(\"三级里程\", 0)) AS \"三级里程\",\n  SUM(COALESCE(\"四级里程\", 0)) AS \"四级里程\",\n  SUM(COALESCE(\"等外里程\", 0)) AS \"等外里程\",\n  SUM(COALESCE(\"高速里程\",0)+COALESCE(\"一级里程\",0)+COALESCE(\"二级里程\",0)+COALESCE(\"三级里程\",0)+COALESCE(\"四级里程\",0)+COALESCE(\"等外里程\",0)) AS \"里程合计\"\nFROM \"全省各县区历年公路基本情况统计表\"\nWHERE \"年份\" = '{年份}'\nGROUP BY SUBSTR(\"行政区划代码\", 1, 4), \"年份\"\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {年份} 替换为目标年份，如 2025"
+    },
+    {
+      "name": "各地市隧道统计",
+      "description": "按地市分组统计隧道座数和延米，含按长度分类",
+      "baseTable": "全省各县区历年公路基本情况统计表",
+      "statement": "SELECT\n  SUBSTR(\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(\"市\") AS \"地市\",\n  \"年份\",\n  SUM(COALESCE(\"隧道总座数\", 0)) AS \"隧道总座数\",\n  SUM(COALESCE(\"隧道总长度\", 0)) AS \"隧道总长度\",\n  SUM(COALESCE(\"特长隧道数\", 0)) AS \"特长隧道数\",\n  SUM(COALESCE(\"特长隧道延米\", 0)) AS \"特长隧道延米\",\n  SUM(COALESCE(\"长隧道数\", 0)) AS \"长隧道数\",\n  SUM(COALESCE(\"长隧道延米\", 0)) AS \"长隧道延米\",\n  SUM(COALESCE(\"中隧道数\", 0)) AS \"中隧道数\",\n  SUM(COALESCE(\"中隧道延米\", 0)) AS \"中隧道延米\",\n  SUM(COALESCE(\"短隧道数\", 0)) AS \"短隧道数\",\n  SUM(COALESCE(\"短隧道延米\", 0)) AS \"短隧道延米\"\nFROM \"全省各县区历年公路基本情况统计表\"\nWHERE \"年份\" = '{年份}'\nGROUP BY SUBSTR(\"行政区划代码\", 1, 4), \"年份\"\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {年份} 替换为目标年份，如 2025"
+    },
+    {
+      "name": "各行政等级公路里程",
+      "description": "按公路行政等级统计各技术等级里程",
+      "baseTable": "全省各县区历年公路基本情况统计表",
+      "statement": "SELECT\n  \"年份\",\n  \"行政等级\",\n  SUM(COALESCE(\"高速里程\", 0)) AS \"高速里程\",\n  SUM(COALESCE(\"一级里程\", 0)) AS \"一级里程\",\n  SUM(COALESCE(\"二级里程\", 0)) AS \"二级里程\",\n  SUM(COALESCE(\"三级里程\", 0)) AS \"三级里程\",\n  SUM(COALESCE(\"四级里程\", 0)) AS \"四级里程\",\n  SUM(COALESCE(\"等外里程\", 0)) AS \"等外里程\",\n  SUM(COALESCE(\"公路通车里程\", 0)) AS \"里程合计\"\nFROM \"全省各县区历年公路基本情况统计表\"\nWHERE \"年份\" = '{年份}'\nGROUP BY \"年份\", \"行政等级\"\n",
+      "usageHint": "将 {年份} 替换为目标年份，如 2025"
+    },
+    {
+      "name": "年度养护项目完成情况",
+      "description": "统计指定计划年度的农村公路养护项目数量、总投资、累计完成投资和里程",
+      "baseTable": "农村公路养护项目",
+      "statement": "SELECT\n  A.\"计划年度\",\n  SUBSTR(A.\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(A.\"市\") AS \"地市\",\n  SUM(1) AS \"项目数量\",\n  SUM(COALESCE(A.\"项目总投资(万)\", 0)) AS \"总投资_万元\",\n  SUM(COALESCE(A.\"项目里程\", 0)) AS \"项目里程_公里\",\n  SUM(COALESCE(B.\"累计完成投资\", 0)) AS \"累计完成投资_万元\",\n  SUM(COALESCE(B.\"累计完成里程\", 0)) AS \"累计完成里程_公里\"\nFROM \"农村公路养护项目\" A\nLEFT JOIN (\n  SELECT \"项目编码\",\n         SUM(CAST(\"当月完成投资(万元)\" AS DOUBLE)) AS \"累计完成投资\",\n         SUM(CAST(\"当月完成里程(公里)\" AS DOUBLE)) AS \"累计完成里程\"\n  FROM \"农村公路养护项目进度信息\"\n  GROUP BY \"项目编码\"\n) B ON A.\"项目编码\" = B.\"项目编码\"\nWHERE A.\"计划年度\" = '{计划年度}'\nGROUP BY A.\"计划年度\", SUBSTR(A.\"行政区划代码\", 1, 4)\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {计划年度} 替换为目标年度，如 2024"
+    },
+    {
+      "name": "年度建设项目完成情况",
+      "description": "统计指定计划年度的农村公路建设项目数量、总投资、累计完成投资和里程",
+      "baseTable": "农村公路建设项目",
+      "statement": "SELECT\n  A.\"计划年度\",\n  SUBSTR(A.\"行政区划代码\", 1, 4) AS \"地市代码\",\n  MAX(A.\"市\") AS \"地市\",\n  SUM(1) AS \"项目数量\",\n  SUM(COALESCE(A.\"总投资(万元)\", 0)) AS \"总投资_万元\",\n  SUM(COALESCE(A.\"建设规模(公里)\", 0)) AS \"建设规模_公里\",\n  SUM(COALESCE(B.\"累计完成投资\", 0)) AS \"累计完成投资_万元\",\n  SUM(COALESCE(B.\"累计完成里程\", 0)) AS \"累计完成里程_公里\"\nFROM \"农村公路建设项目\" A\nLEFT JOIN (\n  SELECT \"项目编码\",\n         SUM(CAST(\"当月完成投资(万元)\" AS DOUBLE)) AS \"累计完成投资\",\n         SUM(CAST(\"当月完成里程(公里)\" AS DOUBLE)) AS \"累计完成里程\"\n  FROM \"农村公路建设项目进度信息\"\n  GROUP BY \"项目编码\"\n) B ON A.\"项目编码\" = B.\"项目编码\"\nWHERE A.\"计划年度\" = '{计划年度}'\nGROUP BY A.\"计划年度\", SUBSTR(A.\"行政区划代码\", 1, 4)\nORDER BY \"地市代码\"\n",
+      "usageHint": "将 {计划年度} 替换为目标年度，如 2024"
+    }
+  ],
+  "dataSource": "mssql",
+  "layoutVersion": 2
+}

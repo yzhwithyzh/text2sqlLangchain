@@ -1,0 +1,11 @@
+active: XinDongAI_Test
+profiles:
+  XinDongAI_Test:
+    datasource: mssql
+    host: localhost
+    port: 1433
+    database: XinDongAI_Test
+    user: wren_user
+    password: 'Wren@2026!'
+    driver: 'ODBC Driver 17 for SQL Server'
+    

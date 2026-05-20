@@ -1,0 +1,25 @@
+name: 年度养护项目完成情况
+description: 统计指定计划年度的农村公路养护项目数量、总投资、累计完成投资和里程
+base_table: 农村公路养护项目
+statement: |
+  SELECT
+    A."计划年度",
+    SUBSTR(A."行政区划代码", 1, 4) AS "地市代码",
+    MAX(A."市") AS "地市",
+    SUM(1) AS "项目数量",
+    SUM(COALESCE(A."项目总投资(万)", 0)) AS "总投资_万元",
+    SUM(COALESCE(A."项目里程", 0)) AS "项目里程_公里",
+    SUM(COALESCE(B."累计完成投资", 0)) AS "累计完成投资_万元",
+    SUM(COALESCE(B."累计完成里程", 0)) AS "累计完成里程_公里"
+  FROM "农村公路养护项目" A
+  LEFT JOIN (
+    SELECT "项目编码",
+           SUM(CAST("当月完成投资(万元)" AS DOUBLE)) AS "累计完成投资",
+           SUM(CAST("当月完成里程(公里)" AS DOUBLE)) AS "累计完成里程"
+    FROM "农村公路养护项目进度信息"
+    GROUP BY "项目编码"
+  ) B ON A."项目编码" = B."项目编码"
+  WHERE A."计划年度" = '{计划年度}'
+  GROUP BY A."计划年度", SUBSTR(A."行政区划代码", 1, 4)
+  ORDER BY "地市代码"
+usage_hint: 将 {计划年度} 替换为目标年度，如 2024

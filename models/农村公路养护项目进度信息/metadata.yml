@@ -1,0 +1,79 @@
+name: 农村公路养护项目进度信息
+table_reference:
+  catalog: ''
+  schema: dbo
+  table: 农村公路养护项目进度信息
+columns:
+- name: 填报单位名称
+  type: VARCHAR(40)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 填报单位名称
+- name: 项目编码
+  type: VARCHAR(23)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 项目编码
+- name: 年月代码
+  type: VARCHAR(8)
+  is_calculated: false
+  not_null: true
+  is_primary_key: false
+  properties:
+    description: 年月代码
+- name: 年月
+  type: VARCHAR(20)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 年月
+- name: 工程状态
+  type: VARCHAR(20)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 工程状态
+- name: 当月完成投资(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 当月完成投资(万元)
+- name: 当月完成里程(公里)
+  type: DECIMAL(18, 3)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 当月完成里程(公里)
+- name: 当月支出中央车购税(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 当月支出中央车购税(万元)
+- name: 当月支出省成品油税补助(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 当月支出省成品油税补助(万元)
+- name: 当月支出政府还贷二级路取消收费补助资金(万元)
+  type: DECIMAL(18, 4)
+  is_calculated: false
+  not_null: false
+  is_primary_key: false
+  properties:
+    description: 当月支出政府还贷二级路取消收费补助资金(万元)
+cached: false
+properties:
+  description: 农村公路养护项目进度信息

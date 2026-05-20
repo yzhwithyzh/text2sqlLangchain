@@ -1,0 +1,23 @@
+name: 各地市桥梁统计
+description: 按地市分组统计桥梁座数和延米，含按跨径分和按技术状况分
+base_table: 全省各县区历年公路基本情况统计表
+statement: |
+  SELECT
+    SUBSTR("行政区划代码", 1, 4) AS "地市代码",
+    MAX("市") AS "地市",
+    "年份",
+    SUM(COALESCE("桥梁总座数", 0)) AS "桥梁总座数",
+    SUM(COALESCE("桥梁总长度", 0)) AS "桥梁总长度",
+    SUM(COALESCE("特大桥座数", 0)) AS "特大桥座数",
+    SUM(COALESCE("特大桥延米", 0)) AS "特大桥延米",
+    SUM(COALESCE("大桥座数", 0)) AS "大桥座数",
+    SUM(COALESCE("大桥延米", 0)) AS "大桥延米",
+    SUM(COALESCE("中桥座数", 0)) AS "中桥座数",
+    SUM(COALESCE("中桥延米", 0)) AS "中桥延米",
+    SUM(COALESCE("小桥座数", 0)) AS "小桥座数",
+    SUM(COALESCE("小桥延米", 0)) AS "小桥延米"
+  FROM "全省各县区历年公路基本情况统计表"
+  WHERE "年份" = '{年份}'
+  GROUP BY SUBSTR("行政区划代码", 1, 4), "年份"
+  ORDER BY "地市代码"
+usage_hint: 将 {年份} 替换为目标年份，如 2025
