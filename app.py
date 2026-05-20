@@ -882,7 +882,9 @@ elif page == "⚙️ 系统配置":
     # 数据库连接
     st.subheader("数据库连接")
     try:
-        profiles_file = Path.home() / ".wren" / "profiles.yml"
+        local_profiles_file = PROJECT_DIR / "profiles.yml"
+        global_profiles_file = Path.home() / ".wren" / "profiles.yml"
+        profiles_file = local_profiles_file if local_profiles_file.exists() else global_profiles_file
         project_cfg = yaml.safe_load((PROJECT_DIR / "wren_project.yml").read_text(encoding="utf-8"))
         profile_name = project_cfg.get("profile")
         profiles = yaml.safe_load(profiles_file.read_text(encoding="utf-8"))

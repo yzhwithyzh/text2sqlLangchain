@@ -28,7 +28,9 @@ import yaml
 
 PROJECT_DIR = Path(__file__).parent
 WREN_PROJECT = PROJECT_DIR / "wren_project.yml"
-PROFILES_FILE = Path.home() / ".wren" / "profiles.yml"
+_local_profiles = PROJECT_DIR / "profiles.yml"
+_global_profiles = Path.home() / ".wren" / "profiles.yml"
+PROFILES_FILE = _local_profiles if _local_profiles.exists() else _global_profiles
 
 with open(WREN_PROJECT, encoding="utf-8") as f:
     project_cfg = yaml.safe_load(f)

@@ -8,4 +8,6 @@ profiles:
     user: wren_user
     password: 'Wren@2026!'
     driver: 'ODBC Driver 17 for SQL Server'
+    kwargs:
+      TrustServerCertificate: 'yes'
     
