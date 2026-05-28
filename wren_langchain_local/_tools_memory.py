@@ -49,8 +49,10 @@ def _build_fetch_context(toolkit: WrenToolkit, *, raise_on_error: bool):
         """Fetch relevant schema, business context, and project rules for a question.
 
         Call this BEFORE writing SQL so you query the correct Wren models and
-        columns. Use ``item_type`` to narrow scope (e.g. only columns) and
-        ``model`` to narrow to a single model when known.
+        columns.  The ``limit`` controls the max number of **tables** returned
+        (default 5); each table includes all its columns and related
+        relationships automatically.  Use ``model`` to narrow to a single
+        model when known.
 
         IMPORTANT: when the user's question uses pronouns or references prior
         context (e.g. "那2025年呢？"), expand it into a complete standalone

@@ -67,13 +67,18 @@ def format_fetch_context_content(result: dict[str, Any]) -> str:
     """Render get_context output as readable text.
 
     Strategy ``full`` returns the schema text directly.
-    Strategy ``search`` returns a numbered list of items.
+    Strategy ``search`` returns a flat numbered list (legacy).
+    Strategy ``search_expanded`` returns structured per-table context.
     """
     strategy = result.get("strategy")
     if strategy == "full":
         text = result.get("schema", "")
         return _cap_to_bytes(text, suffix="\n\n...[truncated]")
 
+    if strategy == "search_expanded":
+        return _format_expanded(result)
+
+    # Legacy flat search fallback
     items = result.get("results", []) or []
     if not items:
         return "_No relevant context items found._"
@@ -82,11 +87,78 @@ def format_fetch_context_content(result: dict[str, Any]) -> str:
     for i, item in enumerate(items, start=1):
         item_type = item.get("item_type", "item")
         name = item.get("name", "")
-        summary = item.get("summary") or item.get("text") or ""
-        if len(summary) > 120:
-            summary = summary[:117] + "..."
-        lines.append(f"{i}. [{item_type}] {name} — {summary}")
+        text = item.get("summary") or item.get("text") or ""
+        lines.append(f"{i}. [{item_type}] {name} — {text}")
     return _cap_to_bytes("\n".join(lines), suffix="\n...[truncated]")
+
+
+def _format_expanded(result: dict[str, Any]) -> str:
+    """Format ``search_expanded`` results as structured per-table context.
+
+    Output resembles the ``full`` strategy's ``describe_schema`` format so the
+    LLM sees a consistent schema representation regardless of strategy.
+    """
+    models_data: dict = result.get("models", {})
+    rels: list = result.get("relationships", [])
+
+    if not models_data:
+        return "_No relevant context items found._"
+
+    lines: list[str] = []
+
+    for model_name, data in models_data.items():
+        via_rel = data.get("from_relationship", False)
+        tag = " (via relationship)" if via_rel else ""
+        model_rec = data.get("model", {})
+        desc = model_rec.get("text", "") if model_rec else ""
+
+        lines.append(f"### Model: {model_name}{tag}")
+        if desc:
+            lines.append(f"  {desc}")
+        lines.append("  Columns:")
+
+        columns = data.get("columns", [])
+        if columns:
+            for col in columns:
+                col_text = col.get("text", "")
+                name = col.get("item_name", "")
+                dtype = col.get("data_type", "")
+                expr = col.get("expression", "")
+                is_calc = col.get("is_calculated", False)
+
+                parts = [f"    - {name} ({dtype})"]
+                if is_calc and expr:
+                    parts.append(f" [calculated: {expr}]")
+                if col.get("relationship"):
+                    parts.append(f" [relationship: {col['relationship']}]")
+                # Extract description from text if available
+                if col_text:
+                    # text format: "Column 'name' (type) in model 'x': description..."
+                    desc_sep = col_text.find(": ")
+                    if desc_sep != -1:
+                        col_desc = col_text[desc_sep + 2:].rstrip(".")
+                        if col_desc:
+                            parts.append(f" — {col_desc}")
+                lines.append("".join(parts))
+        else:
+            lines.append("    (no columns retrieved)")
+        lines.append("")
+
+    if rels:
+        for rel in rels:
+            name = rel.get("name", "")
+            models_pair = rel.get("models", [])
+            left = models_pair[0] if len(models_pair) > 0 else "?"
+            right = models_pair[1] if len(models_pair) > 1 else "?"
+            join_type = rel.get("joinType", "")
+            condition = rel.get("condition", "")
+            lines.append(f"### Relationship: {name}")
+            lines.append(f"  {left} → {right} ({join_type})")
+            if condition:
+                lines.append(f"  Condition: {condition}")
+            lines.append("")
+
+    return _cap_to_bytes("\n".join(lines), suffix="\n\n...[truncated]")
 
 
 def _cap_to_bytes(text: str, *, suffix: str) -> str:

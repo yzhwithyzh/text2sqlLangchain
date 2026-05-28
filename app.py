@@ -20,6 +20,9 @@ from dotenv import load_dotenv
 PROJECT_DIR = Path(__file__).parent
 load_dotenv(PROJECT_DIR / ".env")
 
+# Windows + Streamlit 下 suppress_stderr 与 tqdm 冲突，禁用进度条避免 WinError 1
+os.environ.setdefault("TQDM_DISABLE", "1")
+
 # --- 页面配置 ---
 st.set_page_config(
     page_title="信动AI问数系统",
@@ -188,9 +191,13 @@ def get_toolkit():
 
 @st.cache_resource
 def get_checkpointer():
-    """获取共享的 MemorySaver（内存级，服务器进程重启后重置）"""
-    from langgraph.checkpoint.memory import MemorySaver
-    return MemorySaver()
+    """获取持久化 checkpointer（SQLite），重启后按 thread_id 恢复会话"""
+    import sqlite3
+    from langgraph.checkpoint.sqlite import SqliteSaver
+    db_path = PROJECT_DIR / ".wren" / "checkpoints.db"
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(str(db_path), check_same_thread=False)
+    return SqliteSaver(conn)
 
 
 @st.cache_resource
